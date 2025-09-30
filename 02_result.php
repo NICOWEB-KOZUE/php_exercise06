@@ -1,6 +1,10 @@
 <?php
-// POSTデータを受け取る
-$name = $_POST['name'];
+
+$name = '';
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST'){
+    $name = $_POST['name'];
+}
 
 ?>
 
